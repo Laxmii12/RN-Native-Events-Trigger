@@ -33,21 +33,26 @@
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string></string>
+	<key>RCTNewArchEnabled</key>
+	<true/>
 	<key>SmartechKeys</key>
 	<dict>
 		<key>SmartechAppGroup</key>
 		<string>group.com.netcore.SmartechApp</string>
 		<key>SmartechAppId</key>
 		<string>0e6fcbcb2600d8ea596051e8030be050</string>
-		<key>SmartechUseAdvId</key>
-		<true/>
 		<key>SmartechAutoFetchLocation</key>
 		<true/>
+		<key>SmartechUseAdvId</key>
+		<true/>
 	</dict>
-	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
-	<key>RCTNewArchEnabled</key>
-	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+		<string>processing</string>
+	</array>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>

@@ -32,3 +32,23 @@ target 'rntestevents' do
     )
   end
 end
+#service extension target
+target 'NSE' do
+  ###
+  
+  # Pods for 'YourServiceExtensionTarget'
+  pod 'SmartPush-iOS-SDK', '~> 3.5.7'
+  
+  
+end
+ 
+#content extension target
+target 'NCE' do
+  ####
+  
+ 
+  # Pods for 'YourContentExtensionTarget'
+  pod 'SmartPush-iOS-SDK', '~> 3.5.7'
+  
+  
+end

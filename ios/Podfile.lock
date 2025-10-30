@@ -1783,7 +1783,7 @@ PODS:
     - React-RCTFBReactNativeSpec
     - ReactCommon/turbomodule/core
     - SocketRocket
-  - react-native-safe-area-context (5.6.1):
+  - react-native-safe-area-context (5.6.2):
     - boost
     - DoubleConversion
     - fast_float
@@ -1801,8 +1801,8 @@ PODS:
     - React-graphics
     - React-ImageManager
     - React-jsi
-    - react-native-safe-area-context/common (= 5.6.1)
-    - react-native-safe-area-context/fabric (= 5.6.1)
+    - react-native-safe-area-context/common (= 5.6.2)
+    - react-native-safe-area-context/fabric (= 5.6.2)
     - React-NativeModulesApple
     - React-RCTFabric
     - React-renderercss
@@ -1813,7 +1813,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - SocketRocket
     - Yoga
-  - react-native-safe-area-context/common (5.6.1):
+  - react-native-safe-area-context/common (5.6.2):
     - boost
     - DoubleConversion
     - fast_float
@@ -1841,7 +1841,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - SocketRocket
     - Yoga
-  - react-native-safe-area-context/fabric (5.6.1):
+  - react-native-safe-area-context/fabric (5.6.2):
     - boost
     - DoubleConversion
     - fast_float
@@ -2440,6 +2440,38 @@ PODS:
     - SocketRocket
     - Yoga
   - Smartech-iOS-SDK (3.7.2)
+  - smartech-push-react-native (3.7.1):
+    - boost
+    - DoubleConversion
+    - fast_float
+    - fmt
+    - glog
+    - hermes-engine
+    - RCT-Folly
+    - RCT-Folly/Fabric
+    - RCTRequired
+    - RCTTypeSafety
+    - React-Codegen
+    - React-Core
+    - React-debug
+    - React-Fabric
+    - React-featureflags
+    - React-graphics
+    - React-ImageManager
+    - React-jsi
+    - React-NativeModulesApple
+    - React-RCTFabric
+    - React-renderercss
+    - React-rendererdebug
+    - React-utils
+    - ReactCodegen
+    - ReactCommon/turbomodule/bridging
+    - ReactCommon/turbomodule/core
+    - SmartPush-iOS-SDK
+    - SocketRocket
+    - Yoga
+  - SmartPush-iOS-SDK (3.5.7):
+    - Smartech-iOS-SDK (>= 3.7.2)
   - SocketRocket (0.7.1)
   - Yoga (0.0.0)
 
@@ -2519,6 +2551,8 @@ DEPENDENCIES:
   - ReactCodegen (from `build/generated/ios`)
   - ReactCommon/turbomodule/core (from `../node_modules/react-native/ReactCommon`)
   - smartech-base-react-native (from `../node_modules/smartech-base-react-native`)
+  - smartech-push-react-native (from `../node_modules/smartech-push-react-native`)
+  - SmartPush-iOS-SDK (~> 3.5.7)
   - SocketRocket (~> 0.7.1)
   - Yoga (from `../node_modules/react-native/ReactCommon/yoga`)
 
@@ -2526,6 +2560,7 @@ SPEC REPOS:
   trunk:
     - React-Codegen
     - Smartech-iOS-SDK
+    - SmartPush-iOS-SDK
     - SocketRocket
 
 EXTERNAL SOURCES:
@@ -2678,6 +2713,8 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon"
   smartech-base-react-native:
     :path: "../node_modules/smartech-base-react-native"
+  smartech-push-react-native:
+    :path: "../node_modules/smartech-push-react-native"
   Yoga:
     :path: "../node_modules/react-native/ReactCommon/yoga"
 
@@ -2723,7 +2760,7 @@ SPEC CHECKSUMS:
   React-logger: fceaaedb9c715923a1900af68a7534e9b3a601a1
   React-Mapbuffer: 7e7ca4c53288117e7e0406e9eaa804bf259b4b30
   React-microtasksnativemodule: 885bebe5c5f25035e1fd0920776078840a0e3a76
-  react-native-safe-area-context: 6d8a7b750e496e37bda47c938320bf2c734d441f
+  react-native-safe-area-context: 54d812805f3c4e08a4580ad086cbde1d8780c2e4
   React-NativeModulesApple: c4bee6aa736092cd347456488a4f97a8e7517604
   React-oscompat: 95875e81f5d4b3c7b2c888d5bd2c9d83450d8bdb
   React-perflogger: d5b5677902d23a6611b700601634271b29356ac6
@@ -2758,9 +2795,11 @@ SPEC CHECKSUMS:
   ReactCommon: c5803af00bd3737dc1631749b1f1da5beba5b049
   smartech-base-react-native: db0f6c2fda26d03c1ff7213088739b44e9ad9e38
   Smartech-iOS-SDK: bfe517be72258d65e93eb550f2d9af64431769a3
+  smartech-push-react-native: b2253fce792be22e8d5ead9d5924ba07e94676b4
+  SmartPush-iOS-SDK: 4b4b814db0760ee9a061c97b7fe1fde1f5367637
   SocketRocket: d4aabe649be1e368d1318fdf28a022d714d65748
   Yoga: 689c8e04277f3ad631e60fe2a08e41d411daf8eb
 
-PODFILE CHECKSUM: 3cdcf4a4961f0a5b9e9f6b34a2f9568c0537209c
+PODFILE CHECKSUM: 4c791df9e7ab939476264c2d64c01bd3f321cc7b
 
 COCOAPODS: 1.16.2
